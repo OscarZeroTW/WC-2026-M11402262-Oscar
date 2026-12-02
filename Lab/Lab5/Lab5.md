@@ -4,9 +4,11 @@
 
 | File | Used for |
 |---|---|
-| `Lab5-ue.log` | UE cell search, synchronization, PRACH, RRC state |
-| `Lab5-gnb.log` | gNB-side cross-check of the Random Access procedure |
-| `Lab5.pcap` | MIB, SIB1, RAR and RRC messages in Wireshark (MAC-NR) |
+| [`Lab5-ue.log`](./Lab5-ue.log) | UE cell search, synchronization, PRACH, RRC state |
+| [`Lab5-gnb.log`](./Lab5-gnb.log) | gNB-side cross-check of the Random Access procedure |
+| [`Lab5.pcap`](./Lab5.pcap) | MIB, SIB1, RAR and RRC messages in Wireshark (MAC-NR) |
+
+The UE log contains the Ki/OPc of the UE's SIM. These are OAI's public default test keys, not real credentials.
 
 All frame numbers below are the frame numbers shown in Wireshark for `Lab5.pcap`; all line numbers are the line numbers of `Lab5-ue.log`.
 

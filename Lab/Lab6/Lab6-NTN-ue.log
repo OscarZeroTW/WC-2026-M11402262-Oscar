@@ -1,0 +1,276 @@
+CMDLINE: "./cmake_targets/ran_build/build/nr-uesoftmodem" "-O" "targets/PROJECTS/GENERIC-NR-5GC/CONF/ue.conf" "--band" "254" "-C" "2488400000" "--CO" "-873500000" "-r" "25" "--numerology" "0" "--ssb" "60" "--rfsim" "--rfsimulator.[0].serveraddr" "127.0.0.1" "--rfsimulator.[0].prop_delay" "20" "--rfsimulator.[0].options" "chanmod" "--time-sync-I" "0.1" "--ntn-initial-time-drift" "-46" "--initial-fo" "57340" "--cont-fo-comp" "2" 
+[CONFIG] function config_libconfig_init returned 0
+[UTIL]   running in SA mode (no --phy-test, --do-ra, --nsa option present)
+[0m[UTIL]   threadCreate() for Tpool0_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool1_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool2_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool3_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool4_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool5_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool6_-1: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for Tpool7_-1: creating thread with affinity ffffffff, priority 97
+[0m[OPT]    OPT disabled
+[0m[HW]     Version: Branch: develop Abrev. Hash: 1144b7b Date: Sun Nov 29 09:35:59 2026 +0100
+[0m[NR_RRC] create TASK_RRC_NRUE 
+[0m[UTIL]   threadCreate() for TASK_RRC_NRUE: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for TASK_NAS_NRUE: creating thread with affinity ffffffff, priority 97
+[0m[SIM]    UICC simulation: IMSI=2089900007487, IMEISV=6754567890123413, Ki=fec86ba6eb707ed08905757b1bb44b8f, OPc=C42449363BBAD02B66D16BC975D77CC1
+[0m[SIM]    will request PDU session ID 1, type 1, DNN oai, NSSAI 1.ffffff
+[0m[NR_MAC] [UE0] Initializing MAC
+[0m[NR_MAC] Initializing dl and ul config_request. num_slots = 10
+[0m[RLC]    Activated srb0 for UE 0
+[0m[UTIL]   threadCreate() for timer thread: creating thread with affinity ffffffff, priority 2
+[0m[UTIL]   threadCreate() for time source iq samples: creating thread with affinity ffffffff, priority 2
+[0m[UTIL]   time manager configuration: [time source: iq_samples] [mode: standalone] [server IP: 127.0.0.1} [server port: 7374] (server IP/port not used)
+[0m[PHY]    Set UE nb_rx_antenna 1, nb_tx_antenna 1, threequarter_fs 0, ofdm_offset_divisor 8
+[0m[PHY]    SA init parameters. DL freq 2488400000 UL offset -873500000 SSB numerology 0 N_RB_DL 25
+[0m[PHY]    Init: N_RB_DL 25, first_carrier_offset 362, nb_prefix_samples 36,nb_prefix_samples0 40, ofdm_symbol_size 512
+[0m[93m[PHY]    samples_per_subframe 7680/per second 7680000, wCP 7168
+[0m[PHY]    Set UE_fo_compensation 0, UE_scan_carrier 0, UE_no_timing_correction 0 
+, chest-freq 0, chest-time 0
+[0m[PHY]    Initializing UE vars for gNB TXant 1, UE RXant 1
+[0m[PHY]    prs_config configuration NOT found..!! Skipped configuring UE for the PRS reception
+[0m[PHY]    HW: Configuring ru_id 0, sample_rate 7680000.000000, tx/rx num_channels 1/1, duplex_mode FDD
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_freq 1614900000 Hz, rx_freq 2488400000 Hz, tune_offset 0
+[0m[PHY]    HW: Configuring channel 0 (rf_chain 0): setting tx_gain 0, rx_gain 110
+[0m[UTIL]   threadCreate() for ru_start_thread: creating thread with affinity ffffffff, priority 97
+[0m[CONFIG] Created new array parameter rfsimulator.[0]
+[CONFIG] New parameter set: serveraddr
+[CONFIG] New parameter set: options
+[CONFIG] New parameter set: prop_delay
+[OCM]    Channel Model (inside of new_channel_desc_scm)=33
+
+[0m[OCM]    [CHANNEL] Getting new channel descriptor, nb_tx 1, nb_rx 1, nb_taps 1, channel_length 0
+[0mSAT_LEO_TRANS: satellite orbit height 600.000000 km
+[OCM]    Model rfsimu_channel_enB0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+[0m[OCM]    Channel Model (inside of new_channel_desc_scm)=33
+
+[0m[OCM]    [CHANNEL] Getting new channel descriptor, nb_tx 1, nb_rx 1, nb_taps 1, channel_length 0
+[0mSAT_LEO_TRANS: satellite orbit height 600.000000 km
+[OCM]    Model rfsimu_channel_ue0 type SAT_LEO_TRANS allocated from config file, list modellist_rfsimu_1
+[0m[HW]     propagation delay 20.000000 ms, 153600 samples
+[0m[HW]     Running as client: will connect to a rfsimulator server side
+[0mInitializing random number generator, seed 15708648489218370701
+[HW]     [RAU] has loaded RFSIMULATOR device.
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     connect() to 127.0.0.1:4043 failed, errno(111)
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     connect() to 127.0.0.1:4043 failed, errno(111)
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     connect() to 127.0.0.1:4043 failed, errno(111)
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     connect() to 127.0.0.1:4043 failed, errno(111)
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     connect() to 127.0.0.1:4043 failed, errno(111)
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     connect() to 127.0.0.1:4043 failed, errno(111)
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     connect() to 127.0.0.1:4043 failed, errno(111)
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     connect() to 127.0.0.1:4043 failed, errno(111)
+[0m[HW]     Trying to connect to 127.0.0.1:4043
+[0m[HW]     Connection to 127.0.0.1:4043 established
+[0m[HW]     Random channel rfsimu_channel_enB0 in rfsimulator activated
+[0m[32m[HW]     RFsim: Number of antennas changed from 0 to 1
+[0m[PHY]    Initializing UE Threads for instance 0 ...
+[0m[UTIL]   threadCreate() for UEthread_0: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for L1_UE_stats_0: creating thread with affinity ffffffff, priority 1
+[0m[UTIL]   threadCreate() for SYNC__actor: creating thread with affinity ffffffff, priority 97
+[0mTYPE <CTRL-C> TO TERMINATE
+[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for DL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for UL__actor: creating thread with affinity ffffffff, priority 97
+[0m[UTIL]   threadCreate() for UL__actor: creating thread with affinity ffffffff, priority 97
+[0m[HW]     Satellite orbit: time -384.941820 s, Position = (0.000000, -2825820.551153, 6380111.803306), Velocity = (0.000000, 6910.505620, 3060.737711)
+[0m[HW]     Downlink delay 18.851851 ms, Doppler shift SAT->UE 57.341441 kHz
+[0m[93m[PHY]    SSB position provided
+[0m[93m[NR_PHY] Starting sync detection
+[0m[PHY]    [UE thread Synch] Running Initial Synch 
+[0m[NR_PHY] Starting cell search with center freq: 2488400000, bandwidth: 25. Scanning for 1 number of GSCN.
+[0m[NR_PHY] Scanning GSCN: 0, with SSB offset: 60, SSB Freq: 0.000000
+[0m[32m[PHY]    Initial sync: pbch decoded sucessfully, ssb index 0
+[0m[PHY]    pbch rx ok. rsrp:51 dB/RE, adjust_rxgain:-1 dB
+[0m[NR_PHY] UE: 0 Cell Detected with GSCN: 0, SSB SC offset: 60, SSB Ref: 0.000000, PSS Corr peak: 90 dB, PSS Corr Average: 59
+[0m[PHY]    [UE0] In synch, rx_offset 6444 samples
+[0m[PHY]    [UE 0] Measured Carrier Frequency offset 57340 Hz
+[0m[32m[PHY]    Initial sync successful, PCI: 0
+[0m[PHY]    Got synch: hw_slot_offset 2, carrier off 57340 Hz
+[0m[NR_RRC] [UE 0] RNTI 0x0000 BCCH update: phyCellID 0->0, arfcn_ssb 0->497770
+[0m[32m[PHY]    UE synchronized! decoded_frame_rx=126 skipped_frames=8 decoded_frame_offset=0
+[0m[PHY]    Resynchronizing RX by 6416 samples
+[0m[93m[HW]     [UE 0] received write reorder clear context
+[0m[PHY]    max_pos_acc = -35, drift during the initial sync 28 samples (8 frames)
+[0m[32m[NR_RRC] [UE 0] RNTI 0x0000 SIB1 decoded
+[0m[NR_MAC] [UE 0] Initial cell selection: dl_frequency=2486150 kHz (from command-line, band=254, scs=0)
+[0m[NR_MAC] Computing frequency (nrarfcn 322530 => 1612650 KHz, NR band 254
+[0m[NR_MAC] Initial cell selection: uplink_frequency=1612650 kHz (from absoluteFrequencyPointA=322530, band=254, scs=0)
+[0m[PHY]    N_TA_offset changed from 0 to 100
+[0m[NR_RRC] [UE 0] RNTI 0x0000 144:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB2
+[0m[NR_RRC] [UE 0] RNTI 0x0000 161:0 Decoding SI
+[0m[32m[NR_RRC] Found SIB19
+[0m[NR_RRC] Epoch frame 161 ahead by 0 frames
+[0m[NR_RRC] val430:5 s, T430:5000 ms, sib19_timer:2500 ms
+[0m[NR_MAC] NTN Config Rxd. Epoch HFN: 0, Epoch SFN: 161, Epoch Subframe: 0, k_offset: 40ms, N_Common_Ta: 18.824196ms, drift: -46.086200µs/s, variant: 0.000160µs/s²
+[0m[NR_MAC] Satellite orbital radius 6977898.802219 m, pos_sat_0 = {0.000000, -2821673.400000, 6381945.700000}, pos_sat_90 = {0.000000, 6381952.701194, 2821657.564932}
+[0m[NR_MAC] Satellite velocity 7557.966687 m/s, angular velocity = 1.083129e-06 rad/ms, vel_sat_0 = {0.000000, 6912.480000, 3056.220000}, vel_sat_90 = {-0.000000, 3056.237151, -6912.472417}
+[0m[PHY]    k_offset: 40ms, N_Common_Ta: 18.824196ms, drift: -46.086200µs/s, variant: 0.000160µs/s², timing_advance_ntn: 289108 samples, DL Doppler shift: 57.341297kHz, UL Doppler shift: 37.211994kHz
+[0m[MAC]    Initialization of 4-Step CBRA procedure
+[0m[NR_MAC] [UE 0] selected PRACH occasion: start_symbol 8 fdm 0 slot 4 format 161
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 161, Slot 4, Symbol 8, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 161.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 10, first_nonzero_root_idx 0, preambleIndex = 41
+[0m[93m[MAC]    [UE 0] Response window timer expired, RAR reception failed
+[0m[NR_MAC] [UE 0] selected PRACH occasion: start_symbol 2 fdm 0 slot 4 format 161
+[0m[NR_MAC] PRACH scheduler: Selected RO Frame 175, Slot 4, Symbol 2, Fdm 0
+[0m[PHY]    PRACH [UE 0] in frame.slot 175.4, placing PRACH in position 728, Msg1/MsgA-Preamble frequency start 0 (k1 0), preamble_offset 13, first_nonzero_root_idx 0, preambleIndex = 52
+[0m[PHY]    [UE 0] RAR-Msg2 decoded
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got BI RAR subPDU 5 ms
+[0m[NR_MAC] [UE 0][RAPROC][RA-RNTI 003b] Got RAPID RAR subPDU
+[0m[32m[NR_MAC] [UE 0][RAPROC][176.1] Found RAR with the intended RAPID 52
+[0m[32m[NR_MAC] [RAPROC][180.9] RA-Msg3 transmitted
+[0m[32m[NR_MAC] [UE 0][181.8][RAPROC] 4-Step RA procedure succeeded. CBRA: Contention Resolution is successful.
+[0m[NR_RRC] [UE 0] RNTI 0x6779 [RAPROC] Logical Channel DL-CCCH (SRB0), Received NR_RRCSetup
+[0m[RLC]    Added srb 1 to UE 0
+[0m[NR_RRC] [UE 0] RNTI 0x6779 State = NR_RRC_CONNECTED
+[0m[NAS]    Generate Initial NAS Message: Registration Request
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_ESTABLISH_IND: asCause 0
+[0m[MAC]    [UE 0] Applying CellGroupConfig from gNodeB
+[0m[NR_RRC] [UE 0] RNTI 0x6779 [RAPROC] Logical Channel UL-DCCH (SRB1), Generating RRCSetupComplete (bytes32)
+[0m[NAS]    [UE 0] Received NAS_DOWNLINK_DATA_IND type FGS_REGISTRATION_REJECT with length 4
+[0m[1;31m[NAS]    Received Registration Reject cause: PLMN_not_allowed
+[0m[NAS]    [UE 0] Received NAS_DOWNLINK_DATA_IND type FGS_REGISTRATION_REJECT with length 4
+[0m[NR_RRC] [UE 0] RNTI 0x6779 RRC Released RLC entity lc_id=1
+[0m[NR_RRC] [UE 0] RNTI 0x6779 RRC moved into IDLE state
+[0m[NAS]    [UE 0] Received NR_NAS_CONN_RELEASE_IND: cause OTHER
+[0m[32m[NR_MAC] Received detach indication
+[0m[HW]     Satellite orbit: time -383.941942 s, Position = (0.000000, -2818909.235515, 6383168.424217), Velocity = (0.000000, 6913.816345, 3053.251842)
+[0m[HW]     Downlink delay 18.805771 ms, Doppler shift SAT->UE 57.341359 kHz
+[0m[HW]     Satellite orbit: time -382.941988 s, Position = (0.000000, -2811994.084920, 6386217.791179), Velocity = (0.000000, 6917.119213, 3045.761818)
+[0m[HW]     Downlink delay 18.759687 ms, Doppler shift SAT->UE 57.341208 kHz
+[0m[HW]     Satellite orbit: time -381.942034 s, Position = (0.000000, -2805075.636566, 6389259.666279), Velocity = (0.000000, 6920.413966, 3038.268223)
+[0m[HW]     Downlink delay 18.713604 ms, Doppler shift SAT->UE 57.340989 kHz
+[0m[HW]     Satellite orbit: time -380.942080 s, Position = (0.000000, -2798153.898571, 6392294.045952), Velocity = (0.000000, 6923.700601, 3030.771064)
+[0m[HW]     Downlink delay 18.667520 ms, Doppler shift SAT->UE 57.340700 kHz
+[0mEntering ITTI signals handler
+TYPE <CTRL-C> TO TERMINATE
+[HW]     Satellite orbit: time -379.942126 s, Position = (0.000000, -2791228.874545, 6395320.928609), Velocity = (0.000000, 6926.979116, 3023.270347)
+[0m[HW]     Downlink delay 18.621437 ms, Doppler shift SAT->UE 57.340342 kHz
+[0m[HW]     Satellite orbit: time -378.942172 s, Position = (0.000000, -2784300.580729, 6398340.307154), Velocity = (0.000000, 6930.249502, 3015.766087)
+[0m[HW]     Downlink delay 18.575355 ms, Doppler shift SAT->UE 57.339914 kHz
+[0m[HW]     Satellite orbit: time -377.942219 s, Position = (0.000000, -2777369.018937, 6401352.180801), Velocity = (0.000000, 6933.511760, 3008.258288)
+[0m[HW]     Downlink delay 18.529272 ms, Doppler shift SAT->UE 57.339415 kHz
+[0m[HW]     Satellite orbit: time -376.942264 s, Position = (0.000000, -2770434.197297, 6404356.546012), Velocity = (0.000000, 6936.765885, 3000.746959)
+[0m[HW]     Downlink delay 18.483190 ms, Doppler shift SAT->UE 57.338844 kHz
+[0m[HW]     Satellite orbit: time -375.942310 s, Position = (0.000000, -2763496.127556, 6407353.397697), Velocity = (0.000000, 6940.011872, 2993.232111)
+[0m[HW]     Downlink delay 18.437109 ms, Doppler shift SAT->UE 57.338202 kHz
+[0m[HW]     Satellite orbit: time -374.942357 s, Position = (0.000000, -2756554.816952, 6410342.732736), Velocity = (0.000000, 6943.249718, 2985.713752)
+[0m[HW]     Downlink delay 18.391028 ms, Doppler shift SAT->UE 57.337488 kHz
+[0m[HW]     Satellite orbit: time -373.942403 s, Position = (0.000000, -2749610.272725, 6413324.548012), Velocity = (0.000000, 6946.479418, 2978.191892)
+[0m[HW]     Downlink delay 18.344948 ms, Doppler shift SAT->UE 57.336700 kHz
+[0m[HW]     Satellite orbit: time -372.942449 s, Position = (0.000000, -2742662.502114, 6416298.840414), Velocity = (0.000000, 6949.700971, 2970.666537)
+[0m[HW]     Downlink delay 18.298868 ms, Doppler shift SAT->UE 57.335840 kHz
+[0m[HW]     Satellite orbit: time -371.942495 s, Position = (0.000000, -2735711.514176, 6419265.606065), Velocity = (0.000000, 6952.914371, 2963.137697)
+[0m[HW]     Downlink delay 18.252789 ms, Doppler shift SAT->UE 57.334905 kHz
+[0m[HW]     Satellite orbit: time -370.942541 s, Position = (0.000000, -2728757.315252, 6422224.842254), Velocity = (0.000000, 6956.119615, 2955.605379)
+[0m[HW]     Downlink delay 18.206711 ms, Doppler shift SAT->UE 57.333895 kHz
+[0m[HW]     Satellite orbit: time -369.942587 s, Position = (0.000000, -2721799.918028, 6425176.543584), Velocity = (0.000000, 6959.316699, 2948.069596)
+[0m[HW]     Downlink delay 18.160633 ms, Doppler shift SAT->UE 57.332811 kHz
+[0m[HW]     Satellite orbit: time -368.942633 s, Position = (0.000000, -2714839.325230, 6428120.708900), Velocity = (0.000000, 6962.505619, 2940.530353)
+[0m[HW]     Downlink delay 18.114557 ms, Doppler shift SAT->UE 57.331650 kHz
+[0m[HW]     Satellite orbit: time -367.942679 s, Position = (0.000000, -2707875.551369, 6431057.332064), Velocity = (0.000000, 6965.686371, 2932.987664)
+[0m[HW]     Downlink delay 18.068482 ms, Doppler shift SAT->UE 57.330413 kHz
+[0m[HW]     Satellite orbit: time -366.942725 s, Position = (0.000000, -2700908.597360, 6433986.412692), Velocity = (0.000000, 6968.858953, 2925.441531)
+[0m[HW]     Downlink delay 18.022407 ms, Doppler shift SAT->UE 57.329099 kHz
+[0m[HW]     Satellite orbit: time -365.942772 s, Position = (0.000000, -2693938.478631, 6436907.944297), Velocity = (0.000000, 6972.023358, 2917.891970)
+[0m[HW]     Downlink delay 17.976334 ms, Doppler shift SAT->UE 57.327708 kHz
+[0m[HW]     Satellite orbit: time -364.942817 s, Position = (0.000000, -2686965.197009, 6439821.926114), Velocity = (0.000000, 6975.179586, 2910.338982)
+[0m[HW]     Downlink delay 17.930262 ms, Doppler shift SAT->UE 57.326238 kHz
+[0m[HW]     Satellite orbit: time -363.941863 s, Position = (0.000000, -2679981.784156, 6442731.256741), Velocity = (0.000000, 6978.330777, 2902.775022)
+[0m[HW]     Downlink delay 17.884145 ms, Doppler shift SAT->UE 57.324688 kHz
+[0m[HW]     Satellite orbit: time -362.941910 s, Position = (0.000000, -2673002.206319, 6445630.117763), Velocity = (0.000000, 6981.470627, 2895.215215)
+[0m[HW]     Downlink delay 17.838075 ms, Doppler shift SAT->UE 57.323059 kHz
+[0m[HW]     Satellite orbit: time -361.941956 s, Position = (0.000000, -2666019.489235, 6448521.419133), Velocity = (0.000000, 6984.602289, 2887.652008)
+[0m[HW]     Downlink delay 17.792007 ms, Doppler shift SAT->UE 57.321351 kHz
+[0m[HW]     Satellite orbit: time -360.942002 s, Position = (0.000000, -2659033.646548, 6451405.155199), Velocity = (0.000000, 6987.725757, 2880.085416)
+[0m[HW]     Downlink delay 17.745940 ms, Doppler shift SAT->UE 57.319562 kHz
+[0m[HW]     Satellite orbit: time -359.942048 s, Position = (0.000000, -2652044.686455, 6454281.322583), Velocity = (0.000000, 6990.841027, 2872.515447)
+[0m[HW]     Downlink delay 17.699874 ms, Doppler shift SAT->UE 57.317691 kHz
+[0m[HW]     Satellite orbit: time -358.942094 s, Position = (0.000000, -2645052.610783, 6457149.920529), Velocity = (0.000000, 6993.948098, 2864.942104)
+[0m[HW]     Downlink delay 17.653810 ms, Doppler shift SAT->UE 57.315738 kHz
+[0m[HW]     Satellite orbit: time -357.942140 s, Position = (0.000000, -2638057.436839, 6460010.941936), Velocity = (0.000000, 6997.046963, 2857.365404)
+[0m[HW]     Downlink delay 17.607748 ms, Doppler shift SAT->UE 57.313702 kHz
+[0m[HW]     Satellite orbit: time -356.942186 s, Position = (0.000000, -2631059.164632, 6462864.386803), Velocity = (0.000000, 7000.137622, 2849.785349)
+[0m[HW]     Downlink delay 17.561687 ms, Doppler shift SAT->UE 57.311583 kHz
+[0m[HW]     Satellite orbit: time -355.942232 s, Position = (0.000000, -2624057.808748, 6465710.249180), Velocity = (0.000000, 7003.220067, 2842.201954)
+[0m[HW]     Downlink delay 17.515628 ms, Doppler shift SAT->UE 57.309379 kHz
+[0m[HW]     Satellite orbit: time -354.942278 s, Position = (0.000000, -2617053.371932, 6468548.527951), Velocity = (0.000000, 7006.294299, 2834.615222)
+[0m[HW]     Downlink delay 17.469571 ms, Doppler shift SAT->UE 57.307091 kHz
+[0m[HW]     Satellite orbit: time -353.942324 s, Position = (0.000000, -2610045.868785, 6471379.217203), Velocity = (0.000000, 7009.360310, 2827.025168)
+[0m[HW]     Downlink delay 17.423516 ms, Doppler shift SAT->UE 57.304717 kHz
+[0m[HW]     Satellite orbit: time -352.942370 s, Position = (0.000000, -2603035.300227, 6474202.316562), Velocity = (0.000000, 7012.418100, 2819.431794)
+[0m[HW]     Downlink delay 17.377463 ms, Doppler shift SAT->UE 57.302256 kHz
+[0m[HW]     Satellite orbit: time -351.942416 s, Position = (0.000000, -2596021.679044, 6477017.820875), Velocity = (0.000000, 7015.467664, 2811.835114)
+[0m[HW]     Downlink delay 17.331411 ms, Doppler shift SAT->UE 57.299708 kHz
+[0m[HW]     Satellite orbit: time -350.942462 s, Position = (0.000000, -2589005.013467, 6479825.726842), Velocity = (0.000000, 7018.508998, 2804.235137)
+[0m[HW]     Downlink delay 17.285362 ms, Doppler shift SAT->UE 57.297073 kHz
+[0m[HW]     Satellite orbit: time -349.942509 s, Position = (0.000000, -2581985.312640, 6482626.030808), Velocity = (0.000000, 7021.542098, 2796.631871)
+[0m[HW]     Downlink delay 17.239315 ms, Doppler shift SAT->UE 57.294349 kHz
+[0m[HW]     Satellite orbit: time -348.942554 s, Position = (0.000000, -2574962.580228, 6485418.731310), Velocity = (0.000000, 7024.566962, 2789.025323)
+[0m[HW]     Downlink delay 17.193270 ms, Doppler shift SAT->UE 57.291535 kHz
+[0m[HW]     Satellite orbit: time -347.942600 s, Position = (0.000000, -2567936.826295, 6488203.824338), Velocity = (0.000000, 7027.583587, 2781.415501)
+[0m[HW]     Downlink delay 17.147228 ms, Doppler shift SAT->UE 57.288631 kHz
+[0m[HW]     Satellite orbit: time -346.942646 s, Position = (0.000000, -2560908.061829, 6490981.305539), Velocity = (0.000000, 7030.591966, 2773.802419)
+[0m[HW]     Downlink delay 17.101187 ms, Doppler shift SAT->UE 57.285637 kHz
+[0m[HW]     Satellite orbit: time -345.942692 s, Position = (0.000000, -2553876.292329, 6493751.172742), Velocity = (0.000000, 7033.592099, 2766.186082)
+[0m[HW]     Downlink delay 17.055150 ms, Doppler shift SAT->UE 57.282550 kHz
+[0m[HW]     Satellite orbit: time -344.942739 s, Position = (0.000000, -2546841.529707, 6496513.421256), Velocity = (0.000000, 7036.583980, 2758.566503)
+[0m[HW]     Downlink delay 17.009114 ms, Doppler shift SAT->UE 57.279371 kHz
+[0m[HW]     Satellite orbit: time -343.942785 s, Position = (0.000000, -2539803.775804, 6499268.050359), Velocity = (0.000000, 7039.567608, 2750.943684)
+[0m[HW]     Downlink delay 16.963082 ms, Doppler shift SAT->UE 57.276099 kHz
+[0m[HW]     Satellite orbit: time -342.941831 s, Position = (0.000000, -2532756.002744, 6502017.797620), Velocity = (0.000000, 7042.545948, 2743.310012)
+[0m[HW]     Downlink delay 16.917006 ms, Doppler shift SAT->UE 57.272729 kHz
+[0m[HW]     Satellite orbit: time -341.941877 s, Position = (0.000000, -2525712.295408, 6504757.167706), Velocity = (0.000000, 7045.513049, 2735.680745)
+[0m[HW]     Downlink delay 16.870979 ms, Doppler shift SAT->UE 57.269267 kHz
+[0m[HW]     Satellite orbit: time -340.941923 s, Position = (0.000000, -2518665.627994, 6507488.906204), Velocity = (0.000000, 7048.471883, 2728.048271)
+[0m[HW]     Downlink delay 16.824954 ms, Doppler shift SAT->UE 57.265709 kHz
+[0m[HW]     Satellite orbit: time -339.941969 s, Position = (0.000000, -2511616.002342, 6510213.012397), Velocity = (0.000000, 7051.422451, 2720.412594)
+[0m[HW]     Downlink delay 16.778933 ms, Doppler shift SAT->UE 57.262054 kHz
+[0m[HW]     Satellite orbit: time -338.942015 s, Position = (0.000000, -2504563.433149, 6512929.480605), Velocity = (0.000000, 7054.364745, 2712.773728)
+[0m[HW]     Downlink delay 16.732914 ms, Doppler shift SAT->UE 57.258302 kHz
+[0m[HW]     Satellite orbit: time -337.942061 s, Position = (0.000000, -2497507.925015, 6515638.309060), Velocity = (0.000000, 7057.298765, 2705.131678)
+[0m[HW]     Downlink delay 16.686899 ms, Doppler shift SAT->UE 57.254452 kHz
+[0m[HW]     Satellite orbit: time -336.942107 s, Position = (0.000000, -2490449.488974, 6518339.493527), Velocity = (0.000000, 7060.224505, 2697.486458)
+[0m[HW]     Downlink delay 16.640886 ms, Doppler shift SAT->UE 57.250502 kHz
+[0m[HW]     Satellite orbit: time -335.942153 s, Position = (0.000000, -2483388.130549, 6521033.031894), Velocity = (0.000000, 7063.141964, 2689.838072)
+[0m[HW]     Downlink delay 16.594877 ms, Doppler shift SAT->UE 57.246451 kHz
+[0m[HW]     Satellite orbit: time -334.942199 s, Position = (0.000000, -2476323.856181, 6523718.921697), Velocity = (0.000000, 7066.051138, 2682.186528)
+[0m[HW]     Downlink delay 16.548871 ms, Doppler shift SAT->UE 57.242299 kHz
+[0m[HW]     Satellite orbit: time -333.942245 s, Position = (0.000000, -2469256.680598, 6526397.157339), Velocity = (0.000000, 7068.952022, 2674.531841)
+[0m[HW]     Downlink delay 16.502869 ms, Doppler shift SAT->UE 57.238046 kHz
+[0m[HW]     Satellite orbit: time -332.942291 s, Position = (0.000000, -2462186.606570, 6529067.737773), Velocity = (0.000000, 7071.844614, 2666.874015)
+[0m[HW]     Downlink delay 16.456870 ms, Doppler shift SAT->UE 57.233689 kHz
+[0m[HW]     Satellite orbit: time -331.942337 s, Position = (0.000000, -2455113.644230, 6531730.659168), Velocity = (0.000000, 7074.728910, 2659.213061)
+[0m[HW]     Downlink delay 16.410875 ms, Doppler shift SAT->UE 57.229227 kHz
+[0m[HW]     Satellite orbit: time -330.942383 s, Position = (0.000000, -2448037.800953, 6534385.918746), Velocity = (0.000000, 7077.604908, 2651.548986)
+[0m[HW]     Downlink delay 16.364883 ms, Doppler shift SAT->UE 57.224661 kHz
+[0m[HW]     Satellite orbit: time -329.942429 s, Position = (0.000000, -2440959.088727, 6537033.512011), Velocity = (0.000000, 7080.472602, 2643.881803)
+[0m[HW]     Downlink delay 16.318895 ms, Doppler shift SAT->UE 57.219989 kHz
+[0m[HW]     Satellite orbit: time -328.942475 s, Position = (0.000000, -2433877.509404, 6539673.438270), Velocity = (0.000000, 7083.331991, 2636.211516)
+[0m[HW]     Downlink delay 16.272910 ms, Doppler shift SAT->UE 57.215209 kHz
+[0m[HW]     Satellite orbit: time -327.942521 s, Position = (0.000000, -2426793.077743, 6542305.692019), Velocity = (0.000000, 7086.183071, 2628.538138)
+[0m[HW]     Downlink delay 16.226930 ms, Doppler shift SAT->UE 57.210322 kHz
+[0m[HW]     Satellite orbit: time -326.942567 s, Position = (0.000000, -2419705.800213, 6544930.270860), Velocity = (0.000000, 7089.025837, 2620.861679)
+[0m[HW]     Downlink delay 16.180954 ms, Doppler shift SAT->UE 57.205325 kHz
+[0m[HW]     Satellite orbit: time -325.942613 s, Position = (0.000000, -2412615.682360, 6547547.172738), Velocity = (0.000000, 7091.860288, 2613.182142)
+[0m[HW]     Downlink delay 16.134981 ms, Doppler shift SAT->UE 57.200219 kHz
+[0m[HW]     Satellite orbit: time -324.942659 s, Position = (0.000000, -2405522.734344, 6550156.393900), Velocity = (0.000000, 7094.686420, 2605.499541)
+[0m[HW]     Downlink delay 16.089013 ms, Doppler shift SAT->UE 57.195001 kHz
+[0m[HW]     Satellite orbit: time -323.942705 s, Position = (0.000000, -2398426.965412, 6552757.930947), Velocity = (0.000000, 7097.504229, 2597.813884)
+[0m[HW]     Downlink delay 16.043049 ms, Doppler shift SAT->UE 57.189670 kHz
+[0m[HW]     Satellite orbit: time -322.942751 s, Position = (0.000000, -2391328.382038, 6555351.781503), Velocity = (0.000000, 7100.313713, 2590.125178)
+[0m[HW]     Downlink delay 15.997089 ms, Doppler shift SAT->UE 57.184227 kHz
+[0m[HW]     Satellite orbit: time -321.942797 s, Position = (0.000000, -2384226.992549, 6557937.942524), Velocity = (0.000000, 7103.114867, 2582.433434)
+[0m[HW]     Downlink delay 15.951134 ms, Doppler shift SAT->UE 57.178668 kHz
+[0m

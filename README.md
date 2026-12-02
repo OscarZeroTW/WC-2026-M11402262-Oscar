@@ -54,4 +54,12 @@
     - Goal:
         - In this lab, you will use the UE log, gNB log and a MAC-NR PCAP to reconstruct how a UE goes from cell search, MIB/SIB1 and 4-step Random Access to RRC_CONNECTED.
     - delivery: **[Link](./Lab/Lab5/Lab5.md)**.
+    -  [x] Peer review : [Vote the Top3](https://docs.google.com/forms/d/e/1FAIpQLSfpKvx7YearQIE6tBgbepTxCc5qGPC8sktOcpu58qNb8HB_iA/viewform)
+
+- **Lab 6: NTN Initial Access and RRC Connection Setup**
+    - Assignment Information: [Lab6](https://github.com/zongyi0311/WC-course-2026/blob/main/Lab6/Lab6.md)
+    - **Deadline : 12:00, Dec. 9**
+    - Goal:
+        - In this lab, you will use the OAI RFsimulator to create a transparent LEO satellite channel and observe how a UE performs synchronization, reads system information, completes Random Access, and establishes an RRC connection in an NTN environment with long propagation delay and Doppler shift.
+    - delivery: **[Link](./Lab/Lab6/Lab6.md)**.
     -  [ ] Peer review : [Vote the Top3]()
