@@ -63,3 +63,11 @@
         - In this lab, you will use the OAI RFsimulator to create a transparent LEO satellite channel and observe how a UE performs synchronization, reads system information, completes Random Access, and establishes an RRC connection in an NTN environment with long propagation delay and Doppler shift.
     - delivery: **[Link](./Lab/Lab6/Lab6.md)**.
     -  [ ] Peer review : [Vote the Top3]()
+
+- **Lab 7: O-RAN Near-RT RIC and xApp**
+    - Assignment Information: [Lab7](https://github.com/zongyi0311/WC-course-2026/blob/main/Lab7/Lab7.md)
+    - **Deadline : 12:00, Dec. 9**
+    - Goal:
+        - In the earlier 5G labs you connected a UE, a gNB, and the 5G Core. This lab adds the O-RAN control plane and then uses it to observe live radio measurements.
+    - delivery: **[Link](./Lab/Lab7/Lab7.md)**.
+    -  [ ] Peer review : [Vote the Top3]()
